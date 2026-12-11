@@ -1,0 +1,163 @@
+stratum,contrast,group1,group0,outcome,mean_g1,se_g1,mean_g0,se_g0,diff,se_diff,t_stat,p_val,n_g1,n_g0,n_cnt
+Pooled,Overall,All,,ic_ai_freq_sch,2.6989,0.0048,,,,,,,261178,0,44
+Pooled,Overall,All,,ic_ai_freq_home,2.9101,0.0043,,,,,,,264864,0,44
+Pooled,Overall,All,,ic_ai_home_minus_sch,0.2002,0.0038,,,,,,,239524,0,44
+Pooled,Overall,All,,ic_ai_wk_sch_pct,52.8379,0.1568,,,,,,,261178,0,44
+Pooled,Overall,All,,ic_ai_wk_home_pct,60.0057,0.1371,,,,,,,264864,0,44
+Pooled,Overall,All,,ic_ai_avail_sch_pct,92.9256,0.0677,,,,,,,282143,0,44
+Pooled,Overall,All,,ic_ai_avail_home_pct,95.6291,0.0499,,,,,,,277048,0,44
+Pooled,Overall,All,,ic_ai_interest_mean,2.565,0.0021,,,,,,,283903,0,44
+Pooled,Overall,All,,ic_ai_interest_agr_pct,57.7445,0.1153,,,,,,,283903,0,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_freq_sch,2.8928,0.0084,2.4974,0.0091,0.3954,0.0126,31.3,4.921e-215,68332,57733,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_freq_home,3.1815,0.0066,2.6291,0.0075,0.5524,0.0097,56.92,0,70239,57749,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_home_minus_sch,0.2831,0.0075,0.1204,0.0076,0.1627,0.0111,14.67,1.029e-48,63812,52168,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_wk_sch_pct,58.5506,0.2757,46.7261,0.317,11.8245,0.4308,27.45,6.842e-166,68332,57733,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_wk_home_pct,68.1381,0.2271,51.3608,0.249,16.7774,0.3216,52.17,0,70239,57749,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_avail_sch_pct,93.0826,0.1251,93.1443,0.1211,-0.0617,0.1744,-0.35,0.7233,73986,62112,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_avail_home_pct,96.4446,0.0791,94.8727,0.1094,1.5718,0.1328,11.84,2.533e-32,72915,60885,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_interest_mean,2.6413,0.0045,2.5003,0.0044,0.141,0.0068,20.83,2.416e-96,73396,63282,44
+Pooled,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_interest_agr_pct,61.0633,0.238,55.0553,0.2531,6.0081,0.3571,16.82,1.623e-63,73396,63282,44
+Pooled,City_vs_Rural,City,Rural,ic_ai_freq_sch,2.711,0.0098,2.5166,0.0223,0.1944,0.0248,7.85,4.099e-15,111681,13680,41
+Pooled,City_vs_Rural,City,Rural,ic_ai_freq_home,2.958,0.0077,2.7203,0.0199,0.2377,0.0215,11.05,2.313e-28,114503,13725,41
+Pooled,City_vs_Rural,City,Rural,ic_ai_home_minus_sch,0.2365,0.0061,0.1917,0.0153,0.0448,0.0168,2.67,0.007486,103401,12256,41
+Pooled,City_vs_Rural,City,Rural,ic_ai_wk_sch_pct,53.3661,0.3031,46.8005,0.7516,6.5656,0.7853,8.36,6.215e-17,111681,13680,41
+Pooled,City_vs_Rural,City,Rural,ic_ai_wk_home_pct,61.5938,0.2496,53.7548,0.6879,7.839,0.7324,10.7,9.859e-27,114503,13725,41
+Pooled,City_vs_Rural,City,Rural,ic_ai_avail_sch_pct,92.5545,0.123,92.8102,0.289,-0.2557,0.3181,-0.8,0.4214,121488,14738,41
+Pooled,City_vs_Rural,City,Rural,ic_ai_avail_home_pct,95.7417,0.0696,95.2571,0.2311,0.4846,0.2387,2.03,0.04232,119618,14436,41
+Pooled,City_vs_Rural,City,Rural,ic_ai_interest_mean,2.6104,0.0036,2.6229,0.0103,-0.0125,0.0115,-1.08,0.2783,122432,15630,41
+Pooled,City_vs_Rural,City,Rural,ic_ai_interest_agr_pct,59.9018,0.1923,61.1716,0.6025,-1.2698,0.6617,-1.92,0.05497,122432,15630,41
+Pooled,Private_vs_Public,Private,Public,ic_ai_freq_sch,2.7918,0.0169,2.6686,0.006,0.1232,0.0188,6.57,4.959e-11,53403,163769,38
+Pooled,Private_vs_Public,Private,Public,ic_ai_freq_home,3.0671,0.0134,2.8882,0.0056,0.179,0.0151,11.86,1.953e-32,54549,166690,38
+Pooled,Private_vs_Public,Private,Public,ic_ai_home_minus_sch,0.2585,0.0113,0.2106,0.0046,0.0479,0.013,3.69,0.0002232,49290,149975,38
+Pooled,Private_vs_Public,Private,Public,ic_ai_wk_sch_pct,55.5572,0.5313,51.9298,0.1951,3.6274,0.6007,6.04,1.556e-09,53403,163769,38
+Pooled,Private_vs_Public,Private,Public,ic_ai_wk_home_pct,64.5165,0.4131,59.3721,0.1708,5.1444,0.4567,11.26,1.97e-29,54549,166690,38
+Pooled,Private_vs_Public,Private,Public,ic_ai_avail_sch_pct,92.2578,0.2087,92.6384,0.0851,-0.3805,0.2295,-1.66,0.09728,57943,177479,38
+Pooled,Private_vs_Public,Private,Public,ic_ai_avail_home_pct,95.898,0.1177,95.502,0.0596,0.3961,0.1274,3.11,0.001884,56959,174526,38
+Pooled,Private_vs_Public,Private,Public,ic_ai_interest_mean,2.6225,0.0075,2.5937,0.0024,0.0287,0.0082,3.52,0.0004358,58080,179865,38
+Pooled,Private_vs_Public,Private,Public,ic_ai_interest_agr_pct,60.3942,0.3763,59.4324,0.1346,0.9619,0.4132,2.33,0.01992,58080,179865,38
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_freq_sch,2.6625,0.0053,2.8828,0.0094,-0.2202,0.0103,-21.43,7.044e-102,202594,49481,44
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_freq_home,2.865,0.0051,3.1485,0.0093,-0.2835,0.011,-25.7,1.105e-145,206139,49707,44
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_home_minus_sch,0.1946,0.0041,0.2415,0.0091,-0.0469,0.0097,-4.84,1.326e-06,186423,45469,44
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_wk_sch_pct,51.7468,0.1702,58.4644,0.3289,-6.7176,0.3545,-18.95,4.609e-80,202594,49481,44
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_wk_home_pct,58.7039,0.1632,67.0628,0.3206,-8.3589,0.3829,-21.83,1.217e-105,206139,49707,44
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_avail_sch_pct,92.9145,0.0751,93.4129,0.1414,-0.4984,0.1543,-3.23,0.001238,219111,53007,44
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_avail_home_pct,95.6879,0.0518,95.8586,0.1195,-0.1706,0.1307,-1.31,0.1918,215517,51855,44
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_interest_mean,2.557,0.0025,2.6113,0.0057,-0.0543,0.0068,-7.95,1.849e-15,219855,52806,44
+Pooled,Native_vs_Immigrant,Native,Immigrant,ic_ai_interest_agr_pct,57.4534,0.142,59.4642,0.2751,-2.0109,0.3415,-5.89,3.912e-09,219855,52806,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_freq_sch,2.6677,0.0064,2.7316,0.0055,-0.0639,0.0072,-8.82,1.16e-18,134215,126961,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_freq_home,2.8763,0.0054,2.9458,0.0055,-0.0695,0.0068,-10.23,1.512e-24,136190,128672,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_home_minus_sch,0.1997,0.0057,0.2007,0.0044,-0.001,0.0069,-0.14,0.8908,123935,115587,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_wk_sch_pct,51.7312,0.2028,54.0012,0.1816,-2.27,0.2259,-10.05,9.5e-24,134215,126961,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_wk_home_pct,59.1808,0.1812,60.8754,0.1822,-1.6946,0.2396,-7.07,1.52e-12,136190,128672,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_avail_sch_pct,93.2925,0.0804,92.5428,0.0932,0.7497,0.1088,6.89,5.484e-12,144320,137821,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_avail_home_pct,96.04,0.0608,95.1997,0.0754,0.8404,0.0933,9.01,2.126e-19,141766,135280,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_interest_mean,2.4482,0.0029,2.6865,0.0029,-0.2383,0.0041,-58.39,0,144870,139031,44
+Pooled,Female_vs_Male,Female/Other,Male,ic_ai_interest_agr_pct,51.874,0.1659,63.8462,0.1576,-11.9722,0.22,-54.42,0,144870,139031,44
+OECD,Overall,All,,ic_ai_freq_sch,2.6883,0.0064,,,,,,,144140,0,24
+OECD,Overall,All,,ic_ai_freq_home,2.8405,0.0054,,,,,,,143456,0,24
+OECD,Overall,All,,ic_ai_home_minus_sch,0.1407,0.0051,,,,,,,133168,0,24
+OECD,Overall,All,,ic_ai_wk_sch_pct,52.3046,0.2064,,,,,,,144140,0,24
+OECD,Overall,All,,ic_ai_wk_home_pct,57.9221,0.1699,,,,,,,143456,0,24
+OECD,Overall,All,,ic_ai_avail_sch_pct,94.6743,0.073,,,,,,,152323,0,24
+OECD,Overall,All,,ic_ai_avail_home_pct,96.0498,0.0678,,,,,,,149178,0,24
+OECD,Overall,All,,ic_ai_interest_mean,2.4229,0.0033,,,,,,,148182,0,24
+OECD,Overall,All,,ic_ai_interest_agr_pct,49.9285,0.1861,,,,,,,148182,0,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_freq_sch,2.8447,0.0104,2.5226,0.0119,0.3222,0.0155,20.78,6.45e-96,37052,32131,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_freq_home,3.0695,0.0096,2.6157,0.0101,0.4538,0.0137,33.24,2.871e-242,37378,31553,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_home_minus_sch,0.2149,0.0088,0.081,0.0098,0.1339,0.0136,9.83,8.261e-23,34924,29176,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_wk_sch_pct,56.715,0.325,47.3701,0.3887,9.3449,0.5108,18.29,9.251e-75,37052,32131,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_wk_home_pct,64.6805,0.2991,51.0391,0.3316,13.6414,0.4507,30.27,2.977e-201,37378,31553,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_avail_sch_pct,95.0034,0.119,94.5718,0.1498,0.4316,0.1854,2.33,0.01989,39056,33974,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_avail_home_pct,96.8936,0.0914,95.3257,0.1562,1.5679,0.1735,9.04,1.614e-19,38570,33071,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_interest_mean,2.516,0.0061,2.3484,0.0069,0.1676,0.0096,17.53,8.342e-69,37949,33211,24
+OECD,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_interest_agr_pct,54.4708,0.3228,46.4015,0.3774,8.0693,0.5027,16.05,5.466e-58,37949,33211,24
+OECD,City_vs_Rural,City,Rural,ic_ai_freq_sch,2.6507,0.0128,2.5962,0.0411,0.0545,0.0428,1.27,0.2029,53902,6170,22
+OECD,City_vs_Rural,City,Rural,ic_ai_freq_home,2.8689,0.0113,2.7474,0.0326,0.1215,0.0346,3.51,0.0004454,54110,6169,22
+OECD,City_vs_Rural,City,Rural,ic_ai_home_minus_sch,0.2077,0.0088,0.1314,0.0217,0.0763,0.0224,3.41,0.0006484,50370,5696,22
+OECD,City_vs_Rural,City,Rural,ic_ai_wk_sch_pct,51.2891,0.3961,49.498,1.3597,1.7911,1.386,1.29,0.1963,53902,6170,22
+OECD,City_vs_Rural,City,Rural,ic_ai_wk_home_pct,58.7574,0.3598,55.2351,1.0233,3.5223,1.1084,3.18,0.001484,54110,6169,22
+OECD,City_vs_Rural,City,Rural,ic_ai_avail_sch_pct,94.398,0.1175,94.33,0.3671,0.0681,0.37,0.18,0.854,57110,6532,22
+OECD,City_vs_Rural,City,Rural,ic_ai_avail_home_pct,96.2126,0.0956,96.1354,0.2805,0.0772,0.2832,0.27,0.7851,56165,6420,22
+OECD,City_vs_Rural,City,Rural,ic_ai_interest_mean,2.4808,0.0054,2.4316,0.0142,0.0492,0.0154,3.19,0.00143,56061,6445,22
+OECD,City_vs_Rural,City,Rural,ic_ai_interest_agr_pct,52.7304,0.2781,49.9693,0.8117,2.7611,0.8741,3.16,0.001585,56061,6445,22
+OECD,Private_vs_Public,Private,Public,ic_ai_freq_sch,2.7868,0.022,2.6717,0.009,0.1152,0.0251,4.58,4.563e-06,25574,90238,19
+OECD,Private_vs_Public,Private,Public,ic_ai_freq_home,2.9484,0.0195,2.8743,0.007,0.0741,0.0215,3.44,0.0005829,25689,90195,19
+OECD,Private_vs_Public,Private,Public,ic_ai_home_minus_sch,0.1479,0.014,0.1907,0.0067,-0.0428,0.0159,-2.69,0.007142,23961,83504,19
+OECD,Private_vs_Public,Private,Public,ic_ai_wk_sch_pct,55.2219,0.7286,51.9199,0.2914,3.302,0.8436,3.91,9.076e-05,25574,90238,19
+OECD,Private_vs_Public,Private,Public,ic_ai_wk_home_pct,61.1497,0.5971,58.984,0.2145,2.1658,0.6582,3.29,0.001,25689,90195,19
+OECD,Private_vs_Public,Private,Public,ic_ai_avail_sch_pct,94.979,0.1846,94.4039,0.0954,0.5751,0.2105,2.73,0.006289,26992,95544,19
+OECD,Private_vs_Public,Private,Public,ic_ai_avail_home_pct,96.6995,0.1312,96.0199,0.0823,0.6797,0.1566,4.34,1.43e-05,26566,93824,19
+OECD,Private_vs_Public,Private,Public,ic_ai_interest_mean,2.4712,0.0099,2.4562,0.0043,0.015,0.0115,1.3,0.1929,26207,93456,19
+OECD,Private_vs_Public,Private,Public,ic_ai_interest_agr_pct,52.5214,0.5022,51.6221,0.2333,0.8992,0.5896,1.53,0.1272,26207,93456,19
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_freq_sch,2.6577,0.0073,2.8327,0.0133,-0.175,0.015,-11.7,1.33e-31,116592,24075,24
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_freq_home,2.8096,0.0064,2.9903,0.0109,-0.1807,0.0128,-14.11,3.09e-45,116467,23622,24
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_home_minus_sch,0.1417,0.0056,0.1411,0.012,5e-04,0.0133,0.04,0.9682,108415,21824,24
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_wk_sch_pct,51.466,0.2394,56.3545,0.4429,-4.8884,0.5158,-9.48,2.604e-21,116592,24075,24
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_wk_home_pct,57.0494,0.2051,62.2208,0.3961,-5.1714,0.4707,-10.99,4.43e-28,116467,23622,24
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_avail_sch_pct,94.7749,0.0815,94.722,0.1656,0.0528,0.1844,0.29,0.7745,123093,25433,24
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_avail_home_pct,96.1522,0.0663,95.999,0.1573,0.1532,0.1584,0.97,0.3337,121005,24565,24
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_interest_mean,2.4103,0.0041,2.4856,0.0083,-0.0752,0.0101,-7.42,1.139e-13,120181,24175,24
+OECD,Native_vs_Immigrant,Native,Immigrant,ic_ai_interest_agr_pct,49.2763,0.2241,53.0767,0.4103,-3.8004,0.489,-7.77,7.739e-15,120181,24175,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_freq_sch,2.643,0.0086,2.7362,0.0073,-0.0932,0.0098,-9.52,1.693e-21,73660,70478,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_freq_home,2.7845,0.0069,2.8996,0.0068,-0.1151,0.0085,-13.62,2.877e-42,73203,70251,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_home_minus_sch,0.1341,0.0068,0.1477,0.0061,-0.0136,0.008,-1.69,0.09128,68429,64737,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_wk_sch_pct,50.7294,0.2799,53.9678,0.2386,-3.2384,0.3196,-10.13,4.008e-24,73660,70478,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_wk_home_pct,56.3779,0.2328,59.5527,0.2171,-3.1747,0.2976,-10.67,1.415e-26,73203,70251,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_avail_sch_pct,95.1437,0.1012,94.1836,0.1055,0.96,0.1459,6.58,4.71e-11,77444,74877,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_avail_home_pct,96.3653,0.0864,95.7189,0.0959,0.6464,0.1214,5.32,1.016e-07,75865,73311,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_interest_mean,2.263,0.004,2.5897,0.0048,-0.3267,0.0058,-55.93,0,75115,73065,24
+OECD,Female_vs_Male,Female/Other,Male,ic_ai_interest_agr_pct,41.7753,0.2288,58.4319,0.2405,-16.6566,0.2895,-57.53,0,75115,73065,24
+Partner,Overall,All,,ic_ai_freq_sch,2.7129,0.0063,,,,,,,117038,0,20
+Partner,Overall,All,,ic_ai_freq_home,2.999,0.0059,,,,,,,121408,0,20
+Partner,Overall,All,,ic_ai_home_minus_sch,0.2806,0.005,,,,,,,106356,0,20
+Partner,Overall,All,,ic_ai_wk_sch_pct,53.5454,0.2089,,,,,,,117038,0,20
+Partner,Overall,All,,ic_ai_wk_home_pct,62.6666,0.1789,,,,,,,121408,0,20
+Partner,Overall,All,,ic_ai_avail_sch_pct,90.7025,0.1022,,,,,,,129820,0,20
+Partner,Overall,All,,ic_ai_avail_home_pct,95.0971,0.0754,,,,,,,127870,0,20
+Partner,Overall,All,,ic_ai_interest_mean,2.733,0.0025,,,,,,,135721,0,20
+Partner,Overall,All,,ic_ai_interest_agr_pct,66.9848,0.151,,,,,,,135721,0,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_freq_sch,2.9563,0.0134,2.464,0.012,0.4923,0.0183,26.88,3.76e-159,31280,25602,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_freq_home,3.3251,0.0108,2.6463,0.0115,0.6788,0.0163,41.55,0,32861,26196,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_home_minus_sch,0.3752,0.0106,0.1732,0.0091,0.202,0.0139,14.5,1.155e-47,28888,22992,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_wk_sch_pct,60.9782,0.4464,45.8729,0.4067,15.1053,0.6016,25.11,4.218e-139,31280,25602,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_wk_home_pct,72.5693,0.3407,51.7702,0.3712,20.7991,0.5321,39.09,0,32861,26196,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_avail_sch_pct,90.6583,0.2243,91.318,0.213,-0.6596,0.2947,-2.24,0.02519,34930,28138,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_avail_home_pct,95.8751,0.1428,94.3024,0.1849,1.5728,0.2331,6.75,1.502e-11,34345,27814,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_interest_mean,2.7929,0.0061,2.679,0.0056,0.1139,0.0086,13.31,1.902e-40,35447,30071,20
+Partner,ESCS_Q4_vs_Q1,ESCS Q4,ESCS Q1,ic_ai_interest_agr_pct,69.0313,0.3185,65.2256,0.341,3.8057,0.4525,8.41,4.12e-17,35447,30071,20
+Partner,City_vs_Rural,City,Rural,ic_ai_freq_sch,2.7744,0.0123,2.4547,0.0247,0.3197,0.029,11.03,2.699e-28,57779,7510,19
+Partner,City_vs_Rural,City,Rural,ic_ai_freq_home,3.0489,0.0097,2.6993,0.0293,0.3495,0.0314,11.12,9.688e-29,60393,7556,19
+Partner,City_vs_Rural,City,Rural,ic_ai_home_minus_sch,0.2674,0.008,0.2417,0.0254,0.0256,0.0273,0.94,0.3481,53031,6560,19
+Partner,City_vs_Rural,City,Rural,ic_ai_wk_sch_pct,55.5505,0.3887,44.7003,0.8582,10.8502,0.9573,11.33,8.945e-30,57779,7510,19
+Partner,City_vs_Rural,City,Rural,ic_ai_wk_home_pct,64.4873,0.3015,52.6107,1.0041,11.8766,1.0795,11,3.735e-28,60393,7556,19
+Partner,City_vs_Rural,City,Rural,ic_ai_avail_sch_pct,90.6917,0.1892,91.6604,0.4517,-0.9687,0.5061,-1.91,0.05561,64378,8206,19
+Partner,City_vs_Rural,City,Rural,ic_ai_avail_home_pct,95.2662,0.1008,94.5893,0.3103,0.6769,0.3336,2.03,0.04244,63453,8016,19
+Partner,City_vs_Rural,City,Rural,ic_ai_interest_mean,2.7353,0.0042,2.7503,0.0107,-0.0149,0.012,-1.25,0.2124,66371,9185,19
+Partner,City_vs_Rural,City,Rural,ic_ai_interest_agr_pct,66.8118,0.2226,68.6256,0.6385,-1.8138,0.6613,-2.74,0.006091,66371,9185,19
+Partner,Private_vs_Public,Private,Public,ic_ai_freq_sch,2.7971,0.0219,2.665,0.0077,0.1321,0.0246,5.37,7.81e-08,27829,73531,19
+Partner,Private_vs_Public,Private,Public,ic_ai_freq_home,3.1896,0.0182,2.9037,0.0077,0.2859,0.0207,13.78,3.474e-43,28860,76495,19
+Partner,Private_vs_Public,Private,Public,ic_ai_home_minus_sch,0.381,0.018,0.2343,0.0061,0.1467,0.0196,7.49,6.87e-14,25329,66471,19
+Partner,Private_vs_Public,Private,Public,ic_ai_wk_sch_pct,55.9139,0.6445,51.9412,0.261,3.9727,0.7517,5.29,1.256e-07,27829,73531,19
+Partner,Private_vs_Public,Private,Public,ic_ai_wk_home_pct,67.9888,0.5158,59.807,0.2464,8.1817,0.6189,13.22,6.817e-40,28860,76495,19
+Partner,Private_vs_Public,Private,Public,ic_ai_avail_sch_pct,89.5297,0.3383,90.6798,0.1225,-1.1501,0.3779,-3.04,0.002338,30951,81935,19
+Partner,Private_vs_Public,Private,Public,ic_ai_avail_home_pct,95.0852,0.175,94.9283,0.0875,0.1569,0.1851,0.85,0.3966,30393,80702,19
+Partner,Private_vs_Public,Private,Public,ic_ai_interest_mean,2.7673,0.0075,2.7356,0.0031,0.0317,0.0083,3.84,0.0001231,31873,86409,19
+Partner,Private_vs_Public,Private,Public,ic_ai_interest_agr_pct,67.9287,0.4041,67.4843,0.1848,0.4444,0.4514,0.98,0.3249,31873,86409,19
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_freq_sch,2.6692,0.0074,2.9509,0.0127,-0.2818,0.0144,-19.59,2.046e-85,86002,25406,20
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_freq_home,2.9372,0.0071,3.3528,0.0141,-0.4156,0.0161,-25.81,7.563e-147,89672,26085,20
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_home_minus_sch,0.2681,0.006,0.374,0.014,-0.106,0.016,-6.62,3.51e-11,78008,23645,20
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_wk_sch_pct,52.1269,0.2393,61.332,0.4679,-9.2051,0.516,-17.84,3.529e-71,86002,25406,20
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_wk_home_pct,60.8635,0.2237,73.3153,0.4368,-12.4518,0.5154,-24.16,6.246e-129,89672,26085,20
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_avail_sch_pct,90.5094,0.1143,91.6906,0.2543,-1.1812,0.2763,-4.28,1.911e-05,96018,27574,20
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_avail_home_pct,95.0886,0.0784,95.6778,0.2093,-0.5892,0.2275,-2.59,0.009615,94512,27290,20
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_interest_mean,2.7355,0.003,2.7623,0.0071,-0.0269,0.0081,-3.3,0.00096,99674,28631,20
+Partner,Native_vs_Immigrant,Native,Immigrant,ic_ai_interest_agr_pct,67.3997,0.176,67.1355,0.3792,0.2642,0.4302,0.61,0.539,99674,28631,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_freq_sch,2.7007,0.0091,2.7256,0.0075,-0.0248,0.011,-2.27,0.02346,60555,56483,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_freq_home,2.9937,0.0076,3.0046,0.0078,-0.0109,0.0097,-1.12,0.2629,62987,58421,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_home_minus_sch,0.2888,0.0077,0.272,0.0072,0.0168,0.0112,1.5,0.1337,55506,50850,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_wk_sch_pct,53.067,0.3031,54.0454,0.2377,-0.9784,0.352,-2.78,0.00544,60555,56483,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_wk_home_pct,62.7667,0.2353,62.5612,0.2419,0.2055,0.3157,0.65,0.5151,62987,58421,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_avail_sch_pct,90.9335,0.1397,90.4624,0.1385,0.4711,0.1886,2.5,0.0125,66876,62944,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_avail_home_pct,95.6271,0.096,94.546,0.1134,1.081,0.1463,7.39,1.466e-13,65901,61969,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_interest_mean,2.6678,0.0037,2.8004,0.0035,-0.1326,0.0049,-26.86,5.731e-159,69755,65966,20
+Partner,Female_vs_Male,Female/Other,Male,ic_ai_interest_agr_pct,63.8563,0.213,70.223,0.2022,-6.3667,0.2766,-23.01,3.358e-117,69755,65966,20

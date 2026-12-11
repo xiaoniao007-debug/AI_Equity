@@ -1,0 +1,11 @@
+# Raw and large intermediate microdata (download directly from official portals)
+data/raw/
+data/interim/
+data/processed/
+*.sav
+*.zip
+*.rds
+*.RData
+.DS_Store
+__pycache__/
+*.pyc
